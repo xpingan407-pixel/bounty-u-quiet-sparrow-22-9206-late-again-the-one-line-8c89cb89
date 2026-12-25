@@ -1,0 +1,1 @@
+Believing in myself adds unshakeable confidence that transforms doubts into opportunities, turning challenges into stepping stones and enabling me to pursue goals with courage, resilience, and unwavering self-trust.

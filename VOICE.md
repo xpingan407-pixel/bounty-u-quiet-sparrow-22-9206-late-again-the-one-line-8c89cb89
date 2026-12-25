@@ -1,0 +1,1 @@
+The voice of this excuse is defensive and self-justifying, masking insecurity with confident-sounding rationalizations while ultimately revealing a pattern of avoiding responsibility.
